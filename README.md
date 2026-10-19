@@ -34,7 +34,7 @@ Dataset: https://physionet.org/content/challenge-2019/1.0.0/
 9. SHAP interpretation
 
 ## Repository contents
-- `notebooks/` : analysis notebooks, one per stage, run in order
+- `notebooks/` : sepsis_pipeline.ipynb
 - `results/` : aggregated tables and figures only (no patient-level data)
 - `requirements.txt` : Python libraries needed
 
